@@ -8,9 +8,6 @@ export default function Contact() {
   const [copied, setCopied] = useState(false)
   const email = "salian.m@northeastern.edu"
 
-  const [copied, setCopied] = useState(false)
-  const email = "manassalian2310@gmail.com"
-
   const copyEmail = async () => {
     try {
       await navigator.clipboard.writeText(email)
